@@ -1,0 +1,16 @@
+name: Executing PowerShell Commands and Scripts
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+
+jobs:
+  run-the-script:
+    name: run the script
+    runs-on: windows-latest
+    steps:
+      - name: Welcome to windows runner
+        shell: powershell
+        run: Write-Host "Welcome to windows runner"
