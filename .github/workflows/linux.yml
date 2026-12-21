@@ -1,0 +1,17 @@
+name: Run a Bash Script on WSL
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  run-the-script:
+    name: run the script
+    runs-on: [self-hosted, Linux, X64]
+    steps:
+      - name: Welcome to the Linux runner
+        shell: bash
+        run: |
+          echo "Welcome to the Linux runner, $RUNNER_NAME!"
+          uname -sr
