@@ -5,23 +5,11 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   powershell:
     runs-on: windows-latest
-    defaults:
-      run:
-        shell: pwsh
     steps:
-      - uses: actions/checkout@v6
-
-      - name: Run inline PowerShell commands
-        run: |
-          Write-Host "PowerShell $($PSVersionTable.PSVersion)"
-          Get-Date -Format 'yyyy-MM-dd HH:mm:ss K'
-          Get-ChildItem -Force
-
-      - name: Run a PowerShell script with parameters
-        run: ./scripts/Show-RunInfo.ps1 -Repository $env:GITHUB_REPOSITORY -Branch $env:GITHUB_REF_NAME
+      - name: Welcome to windows runner
+        run: Write-Host "Welcome to windows runner"
