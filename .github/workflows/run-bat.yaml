@@ -8,7 +8,8 @@ jobs:
     name: run the script
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v6
+      - name: Check out repository
+        uses: actions/checkout@v6
 
       - name: Run the batch file
         shell: powershell
