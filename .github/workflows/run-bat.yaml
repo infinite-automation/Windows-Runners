@@ -1,4 +1,4 @@
-name: Run BAT File on Windows
+name: Run BAT File on Windows 
 
 on:
   push:
