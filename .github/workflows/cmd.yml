@@ -1,0 +1,13 @@
+name: Executing CMD Commands on Windows Runners
+
+on:
+  push:
+
+jobs:
+  run-the-script:
+    name: run the script
+    runs-on: windows-latest
+    steps:
+      - name: Welcome to Windows runner
+        shell: cmd
+        run: echo Welcome to Windows runner
