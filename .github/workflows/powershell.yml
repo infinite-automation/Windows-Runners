@@ -2,8 +2,7 @@ name: Executing PowerShell Commands and Scripts
 
 on:
   push:
-    branches: [main]
-  workflow_dispatch:
+    
 
 
 jobs:
