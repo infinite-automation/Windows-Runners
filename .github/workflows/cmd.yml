@@ -8,6 +8,8 @@ jobs:
     name: run the script
     runs-on: windows-latest
     steps:
-      - name: Welcome to Windows runner
+      - uses: actions/checkout@v6
+
+      - name: Run the batch file
         shell: cmd
-        run: echo Welcome to Windows runner
+        run: call welcome.bat
